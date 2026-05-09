@@ -1,0 +1,4 @@
+read 10
+write 10
+move 5
+rewind 100
